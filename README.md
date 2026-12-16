@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="docs/assets/hero_bento.png" alt="DoppelDash — Multi-Tenant Expense, Leave & Travel Platform" width="100%" />
+</div>
+
+<div align="center">
 
 # DoppelDash — Multi-Tenant Enterprise Operations Platform (Web & Mobile)
 
